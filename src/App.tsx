@@ -32,7 +32,21 @@ export default function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+    <div className="relative flex min-h-screen flex-col text-slate-900">
+      {/* Official CNHS Campus Background */}
+      <div
+        className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-slate-100"
+        aria-hidden="true"
+      >
+        <img
+          src={SYSTEM_INFO.campusBgPath}
+          alt=""
+          referrerPolicy="no-referrer"
+          className="h-full w-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-slate-50/45" />
+      </div>
+
       <TopBar
         activeTab={activeTab}
         onNavigate={handleNavigate}
@@ -80,10 +94,16 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-slate-200 bg-white">
+      <footer className="border-t border-slate-200 bg-white/95 backdrop-blur-xs">
         <div className="mx-auto flex max-w-[1280px] flex-col gap-4 px-4 py-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-          <div>
-            Cuenca National High School · {SYSTEM_INFO.shortName}
+          <div className="flex items-center gap-2.5">
+            <img
+              src={SYSTEM_INFO.schoolLogoPath}
+              alt="Cuenca National High School official logo"
+              referrerPolicy="no-referrer"
+              className="h-6 w-6 shrink-0 object-contain"
+            />
+            <span>Cuenca National High School · {SYSTEM_INFO.shortName}</span>
           </div>
           <div className="flex flex-wrap items-center gap-4">
             <a

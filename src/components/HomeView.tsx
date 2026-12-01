@@ -64,16 +64,24 @@ export function HomeView({ onNavigate, onOpenSection, onOpenPdf }: HomeViewProps
   return (
     <div>
       {/* Hero & Search Hub */}
-      <section className="border-b border-slate-200 bg-white">
+      <section className="border-b border-slate-200/80 bg-white/20">
         <div className="mx-auto max-w-[1200px] px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7">
-              <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500">
-                <span>Cuenca National High School</span>
-                <span aria-hidden="true">·</span>
-                <span className="tabular-nums">{SYSTEM_INFO.version}</span>
-                <span aria-hidden="true">·</span>
-                <span className="tabular-nums">{SYSTEM_INFO.schoolYear}</span>
+            <div className="rounded-xl border border-white/60 bg-white/72 p-6 backdrop-blur-xs sm:p-8 lg:col-span-7">
+              <div className="flex items-center gap-3">
+                <img
+                  src={SYSTEM_INFO.schoolLogoPath}
+                  alt="Cuenca National High School official seal"
+                  referrerPolicy="no-referrer"
+                  className="h-11 w-11 shrink-0 object-contain"
+                />
+                <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-600">
+                  <span className="font-semibold text-slate-800">Cuenca National High School</span>
+                  <span aria-hidden="true">·</span>
+                  <span className="tabular-nums">{SYSTEM_INFO.version}</span>
+                  <span aria-hidden="true">·</span>
+                  <span className="tabular-nums">{SYSTEM_INFO.schoolYear}</span>
+                </div>
               </div>
 
               <h1 className="mt-3 max-w-2xl font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.65rem] lg:leading-[1.15]">
@@ -215,7 +223,7 @@ export function HomeView({ onNavigate, onOpenSection, onOpenPdf }: HomeViewProps
 
             {/* Right Column: Top Urgent Checks */}
             <div className="lg:col-span-5">
-              <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-6">
+              <div className="rounded-xl border border-slate-200 bg-white/85 p-6 backdrop-blur-xs">
                 <h2 className="font-display text-base font-bold text-slate-900">
                   Most Frequent Help Requests
                 </h2>
@@ -325,7 +333,7 @@ export function HomeView({ onNavigate, onOpenSection, onOpenPdf }: HomeViewProps
       </section>
 
       {/* Guide Chapters Overview */}
-      <section className="border-t border-slate-200 bg-white">
+      <section className="border-t border-slate-200/80 bg-white/65 backdrop-blur-[1px]">
         <div className="mx-auto max-w-[1200px] px-4 py-12 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>

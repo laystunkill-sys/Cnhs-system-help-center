@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { FileText, Menu, X } from 'lucide-react';
+import { SYSTEM_INFO } from '../data/knowledgeBase';
 
 export type NavTab = 'home' | 'troubleshooter' | 'docs' | 'roles' | 'school-year' | 'glossary';
 
@@ -28,13 +29,19 @@ export function TopBar({ activeTab, onNavigate, onOpenPdf }: TopBarProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
-        {/* Zone 1: Single-line Brand wordmark */}
+        {/* Zone 1: Single-line Brand wordmark with official school logo */}
         <button
           type="button"
           onClick={() => handleNavClick('home')}
-          className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
+          className="inline-flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
         >
-          CNHS System Help
+          <img
+            src={SYSTEM_INFO.schoolLogoPath}
+            alt="Cuenca National High School official logo"
+            referrerPolicy="no-referrer"
+            className="h-8 w-8 shrink-0 object-contain"
+          />
+          <span>CNHS System Help</span>
         </button>
 
         {/* Zone 2: 5 concise single-line text nav links */}

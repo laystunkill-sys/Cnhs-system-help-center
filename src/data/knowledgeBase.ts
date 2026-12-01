@@ -121,6 +121,8 @@ export const SYSTEM_INFO = {
   systemUrl: 'https://cnhs-system.vercel.app',
   systemHostLabel: 'cnhs-system.vercel.app',
   pdfPath: '/assets/aistudio/CNHS_School_System_User_Guide_86b81dd9.pdf',
+  schoolLogoPath: '/assets/aistudio/Picture1_351b42f7.png',
+  campusBgPath: '/assets/aistudio/cb8629ac-d71f-45f5-a4ff-69ed87b31396_877dbdfe.jpg',
   schoolAddress: 'Bungahan, Cuenca, Batangas',
   email: '301096@deped.gov.ph',
   phones: '043-349-5143 / 043-349-5240',

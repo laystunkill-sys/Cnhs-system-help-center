@@ -1,0 +1,6 @@
+{
+  "name": "CNHS System Help Center",
+  "description": "Self-service help center, interactive troubleshooter, and step-by-step documentation for the Cuenca National High School Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
